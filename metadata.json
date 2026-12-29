@@ -1,0 +1,6 @@
+{
+  "name": "TalkVibe",
+  "description": "हिंदी भाषी बच्चों और सीखने वालों के लिए मज़ेदार इंग्लिश स्पीकिंग ऐप — ऑफ़लाइन लेसन, आवाज़ अभ्यास और गेम प्रोग्रेस।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1054 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "greetings",
+      "order": 1,
+      "titleHi": "अभिवादन",
+      "titleEn": "Greetings",
+      "descriptionHi": "नमस्ते, अलविदा और शिष्टाचार के शब्द सीखें",
+      "iconKey": "wave",
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "greet_1",
+          "type": "mcq",
+          "promptHi": "“नमस्ते” को इंग्लिश में क्या कहते हैं?",
+          "speechText": "Hello",
+          "options": ["Hello", "Goodbye", "Sorry", "Sleep"],
+          "answer": "Hello",
+          "hintHi": "मिलने पर सबसे पहले बोलते हैं।"
+        },
+        {
+          "id": "greet_2",
+          "type": "mcq",
+          "promptHi": "सुबह मिलने पर क्या कहेंगे?",
+          "speechText": "Good morning",
+          "options": ["Good night", "Good morning", "Thank you", "See you"],
+          "answer": "Good morning",
+          "hintHi": "Morning का मतलब सुबह होता है।"
+        },
+        {
+          "id": "greet_3",
+          "type": "match",
+          "promptHi": "हिंदी और इंग्लिश शब्दों की सही जोड़ी मिलाएँ",
+          "pairs": [
+            { "hi": "धन्यवाद", "en": "Thank you" },
+            { "hi": "कृपया", "en": "Please" },
+            { "hi": "माफ़ करें", "en": "Sorry" },
+            { "hi": "अलविदा", "en": "Goodbye" }
+          ]
+        },
+        {
+          "id": "greet_4",
+          "type": "fill",
+          "promptHi": "खाली जगह भरें: रात को सोते समय कहते हैं —",
+          "sentenceTemplate": "Good ____!",
+          "speechText": "Good night",
+          "options": ["morning", "night", "hello", "please"],
+          "answer": "night",
+          "hintHi": "रात को इंग्लिश में night कहते हैं।"
+        },
+        {
+          "id": "greet_5",
+          "type": "translate",
+          "promptHi": "इसे इंग्लिश में लिखें: “आप कैसे हैं?”",
+          "speechText": "How are you",
+          "answer": "How are you",
+          "acceptedAnswers": ["how are you", "how are you?"],
+          "hintHi": "How + are + you"
+        },
+        {
+          "id": "greet_6",
+          "type": "listen",
+          "promptHi": "ध्यान से सुनें और वही इंग्लिश में लिखें",
+          "speechText": "Thank you very much",
+          "answer": "Thank you very much",
+          "acceptedAnswers": ["thank you very much", "thankyou very much"],
+          "hintHi": "यह किसी को बहुत धन्यवाद देने के लिए है।"
+        },
+        {
+          "id": "greet_7",
+          "type": "speak",
+          "promptHi": "बोलकर दोहराएँ",
+          "speechText": "Good morning friend",
+          "answer": "Good morning friend",
+          "acceptedAnswers": ["good morning friend", "good morning my friend"],
+          "hintHi": "गुड मॉर्निंग फ्रेंड"
+        },
+        {
+          "id": "greet_8",
+          "type": "mcq",
+          "promptHi": "“मैं ठीक हूँ” को इंग्लिश में क्या कहेंगे?",
+          "speechText": "I am fine",
+          "options": ["I am fine", "I am sad", "Good evening", "Come here"],
+          "answer": "I am fine",
+          "hintHi": "Fine का अर्थ ठीक होता है।"
+        },
+        {
+          "id": "greet_9",
+          "type": "listen",
+          "promptHi": "सुनें और सही वाक्य लिखें",
+          "speechText": "Nice to meet you",
+          "answer": "Nice to meet you",
+          "acceptedAnswers": ["nice to meet you"],
+          "hintHi": "आपसे मिलकर खुशी हुई।"
+        },
+        {
+          "id": "greet_10",
+          "type": "speak",
+          "promptHi": "प्यार से बोलकर दोहराएँ",
+          "speechText": "See you tomorrow",
+          "answer": "See you tomorrow",
+          "acceptedAnswers": ["see you tomorrow", "see u tomorrow"],
+          "hintHi": "सी यू टुमॉरो (कल मिलते हैं)"
+        }
+      ]
+    },
+    {
+      "id": "self_intro",
+      "order": 2,
+      "titleHi": "अपना परिचय",
+      "titleEn": "Self-Introduction",
+      "descriptionHi": "अपना नाम, उम्र और शहर इंग्लिश में बताना सीखें",
+      "iconKey": "badge",
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "intro_1",
+          "type": "mcq",
+          "promptHi": "“मेरा नाम आरव है” कैसे कहेंगे?",
+          "speechText": "My name is Aarav",
+          "options": ["My name is Aarav", "Your name is Aarav", "This is Aarav house", "Name my Aarav"],
+          "answer": "My name is Aarav",
+          "hintHi": "My name is से शुरू करें।"
+        },
+        {
+          "id": "intro_2",
+          "type": "fill",
+          "promptHi": "सही शब्द चुनकर वाक्य पूरा करें:",
+          "sentenceTemplate": "I ____ a student.",
+          "speechText": "I am a student",
+          "options": ["am", "is", "are", "was"],
+          "answer": "am",
+          "hintHi": "I के साथ हमेशा am लगता है।"
+        },
+        {
+          "id": "intro_3",
+          "type": "match",
+          "promptHi": "हिंदी से इंग्लिश जोड़ियाँ मिलाएँ",
+          "pairs": [
+            { "hi": "मेरा नाम", "en": "My name" },
+            { "hi": "छात्र", "en": "Student" },
+            { "hi": "शहर", "en": "City" },
+            { "hi": "दोस्त", "en": "Friend" }
+          ]
+        },
+        {
+          "id": "intro_4",
+          "type": "translate",
+          "promptHi": "इंग्लिश में लिखें: “मैं भारत से हूँ”",
+          "speechText": "I am from India",
+          "answer": "I am from India",
+          "acceptedAnswers": ["i am from india", "i'm from india"],
+          "hintHi": "I am from + देश का नाम"
+        },
+        {
+          "id": "intro_5",
+          "type": "listen",
+          "promptHi": "सुनें और लिखें",
+          "speechText": "I live in Delhi",
+          "answer": "I live in Delhi",
+          "acceptedAnswers": ["i live in delhi"],
+          "hintHi": "Live in का अर्थ ‘में रहता हूँ’।"
+        },
+        {
+          "id": "intro_6",
+          "type": "speak",
+          "promptHi": "आत्मविश्वास से बोलें",
+          "speechText": "I am ten years old",
+          "answer": "I am ten years old",
+          "acceptedAnswers": ["i am ten years old", "i am 10 years old"],
+          "hintHi": "आई एम टेन इयर्स ओल्ड"
+        },
+        {
+          "id": "intro_7",
+          "type": "mcq",
+          "promptHi": "“तुम्हारा नाम क्या है?” का सही अनुवाद:",
+          "speechText": "What is your name",
+          "options": ["What is your name?", "Where are you?", "How old are you?", "Who is this?"],
+          "answer": "What is your name?",
+          "hintHi": "What मतलब ‘क्या’।"
+        },
+        {
+          "id": "intro_8",
+          "type": "fill",
+          "promptHi": "सही शब्द चुनें:",
+          "sentenceTemplate": "I ____ to read books.",
+          "speechText": "I like to read books",
+          "options": ["like", "go", "eat", "sleep"],
+          "answer": "like",
+          "hintHi": "पसंद करने को like कहते हैं।"
+        },
+        {
+          "id": "intro_9",
+          "type": "listen",
+          "promptHi": "सुनकर इंग्लिश वाक्य लिखें",
+          "speechText": "This is my school",
+          "answer": "This is my school",
+          "acceptedAnswers": ["this is my school"],
+          "hintHi": "यह मेरा स्कूल है।"
+        },
+        {
+          "id": "intro_10",
+          "type": "speak",
+          "promptHi": "बोलकर अभ्यास करें",
+          "speechText": "I love learning English",
+          "answer": "I love learning English",
+          "acceptedAnswers": ["i love learning english"],
+          "hintHi": "आई लव लर्निंग इंग्लिश"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "order": 3,
+      "titleHi": "मेरा परिवार",
+      "titleEn": "Family",
+      "descriptionHi": "माँ, पिता, भाई-बहन और दादा-दादी के बारे में बोलें",
+      "iconKey": "family",
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "fam_1",
+          "type": "mcq",
+          "promptHi": "“माँ” को इंग्लिश में क्या कहते हैं?",
+          "speechText": "Mother",
+          "options": ["Mother", "Father", "Sister", "Uncle"],
+          "answer": "Mother",
+          "hintHi": "M से शुरू होता है।"
+        },
+        {
+          "id": "fam_2",
+          "type": "match",
+          "promptHi": "परिवार के सही नाम मिलाएँ",
+          "pairs": [
+            { "hi": "पिता", "en": "Father" },
+            { "hi": "भाई", "en": "Brother" },
+            { "hi": "बहन", "en": "Sister" },
+            { "hi": "दादी", "en": "Grandmother" }
+          ]
+        },
+        {
+          "id": "fam_3",
+          "type": "fill",
+          "promptHi": "वाक्य पूरा करें:",
+          "sentenceTemplate": "She is my ____.",
+          "speechText": "She is my sister",
+          "options": ["sister", "brother", "father", "grandfather"],
+          "answer": "sister",
+          "hintHi": "She लड़की या महिला के लिए आता है।"
+        },
+        {
+          "id": "fam_4",
+          "type": "translate",
+          "promptHi": "इंग्लिश में लिखें: “मुझे मेरा परिवार पसंद है”",
+          "speechText": "I love my family",
+          "answer": "I love my family",
+          "acceptedAnswers": ["i love my family"],
+          "hintHi": "I love my ____"
+        },
+        {
+          "id": "fam_5",
+          "type": "listen",
+          "promptHi": "सुनें और लिखें",
+          "speechText": "He is my brother",
+          "answer": "He is my brother",
+          "acceptedAnswers": ["he is my brother"],
+          "hintHi": "वह मेरा भाई है।"
+        },
+        {
+          "id": "fam_6",
+          "type": "mcq",
+          "promptHi": "“दादाजी” को इंग्लिश में क्या कहते हैं?",
+          "speechText": "Grandfather",
+          "options": ["Grandfather", "Aunt", "Cousin", "Brother"],
+          "answer": "Grandfather",
+          "hintHi": "Father से पहले Grand लगता है।"
+        },
+        {
+          "id": "fam_7",
+          "type": "speak",
+          "promptHi": "बोलकर दोहराएँ",
+          "speechText": "My mother is very kind",
+          "answer": "My mother is very kind",
+          "acceptedAnswers": ["my mother is very kind", "my mom is very kind"],
+          "hintHi": "माय मदर इज़ वेरी काइंड"
+        },
+        {
+          "id": "fam_8",
+          "type": "fill",
+          "promptHi": "सही शब्द चुनें:",
+          "sentenceTemplate": "We ____ together at home.",
+          "speechText": "We live together at home",
+          "options": ["live", "fly", "swim", "jump"],
+          "answer": "live",
+          "hintHi": "साथ रहने को live together कहते हैं।"
+        },
+        {
+          "id": "fam_9",
+          "type": "listen",
+          "promptHi": "ध्यान से सुनें और टाइप करें",
+          "speechText": "My family is happy",
+          "answer": "My family is happy",
+          "acceptedAnswers": ["my family is happy"],
+          "hintHi": "मेरा परिवार खुश है।"
+        },
+        {
+          "id": "fam_10",
+          "type": "speak",
+          "promptHi": "बोलकर सुनाएँ",
+          "speechText": "I help my parents",
+          "answer": "I help my parents",
+          "acceptedAnswers": ["i help my parents"],
+          "hintHi": "आई हेल्प माय पेरेंट्स"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "order": 4,
+      "titleHi": "खाना और पानी",
+      "titleEn": "Food",
+      "descriptionHi": "फल, खाना और पीने की चीज़ों के नाम सीखें",
+      "iconKey": "food",
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "food_1",
+          "type": "mcq",
+          "promptHi": "“पानी” को इंग्लिश में क्या कहते हैं?",
+          "speechText": "Water",
+          "options": ["Water", "Milk", "Rice", "Bread"],
+          "answer": "Water",
+          "hintHi": "प्यास लगने पर पीते हैं।"
+        },
+        {
+          "id": "food_2",
+          "type": "match",
+          "promptHi": "सही जोड़ी मिलाएँ",
+          "pairs": [
+            { "hi": "दूध", "en": "Milk" },
+            { "hi": "चावल", "en": "Rice" },
+            { "hi": "सेब", "en": "Apple" },
+            { "hi": "आम", "en": "Mango" }
+          ]
+        },
+        {
+          "id": "food_3",
+          "type": "fill",
+          "promptHi": "खाली जगह भरें:",
+          "sentenceTemplate": "I am ____, I want water.",
+          "speechText": "I am thirsty I want water",
+          "options": ["thirsty", "sleepy", "tall", "green"],
+          "answer": "thirsty",
+          "hintHi": "प्यासे को इंग्लिश में thirsty कहते हैं।"
+        },
+        {
+          "id": "food_4",
+          "type": "translate",
+          "promptHi": "इंग्लिश में लिखें: “मुझे भूख लगी है”",
+          "speechText": "I am hungry",
+          "answer": "I am hungry",
+          "acceptedAnswers": ["i am hungry", "i'm hungry"],
+          "hintHi": "I am + hungry"
+        },
+        {
+          "id": "food_5",
+          "type": "listen",
+          "promptHi": "सुनें और इंग्लिश में लिखें",
+          "speechText": "Please give me water",
+          "answer": "Please give me water",
+          "acceptedAnswers": ["please give me water"],
+          "hintHi": "कृपया मुझे पानी दें।"
+        },
+        {
+          "id": "food_6",
+          "type": "mcq",
+          "promptHi": "“यह खाना स्वादिष्ट है” के लिए कौन-सा शब्द सही है?",
+          "speechText": "This food is tasty",
+          "options": ["tasty", "cold", "heavy", "loud"],
+          "answer": "tasty",
+          "hintHi": "स्वाद से जुड़ा शब्द चुनें।"
+        },
+        {
+          "id": "food_7",
+          "type": "speak",
+          "promptHi": "बोलकर दोहराएँ",
+          "speechText": "I eat healthy food",
+          "answer": "I eat healthy food",
+          "acceptedAnswers": ["i eat healthy food"],
+          "hintHi": "आई ईट हेल्दी फ़ूड"
+        },
+        {
+          "id": "food_8",
+          "type": "fill",
+          "promptHi": "सही शब्द चुनें:",
+          "sentenceTemplate": "I ____ milk every morning.",
+          "speechText": "I drink milk every morning",
+          "options": ["drink", "read", "write", "run"],
+          "answer": "drink",
+          "hintHi": "पीने के लिए drink आता है।"
+        },
+        {
+          "id": "food_9",
+          "type": "listen",
+          "promptHi": "सुनें और टाइप करें",
+          "speechText": "I like sweet mangoes",
+          "answer": "I like sweet mangoes",
+          "acceptedAnswers": ["i like sweet mangoes", "i like sweet mango"],
+          "hintHi": "मुझे मीठे आम पसंद हैं।"
+        },
+        {
+          "id": "food_10",
+          "type": "speak",
+          "promptHi": "बोलकर अभ्यास करें",
+          "speechText": "Wash your hands before eating",
+          "answer": "Wash your hands before eating",
+          "acceptedAnswers": ["wash your hands before eating"],
+          "hintHi": "खाना खाने से पहले हाथ धोएँ।"
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "order": 5,
+      "titleHi": "गिनती",
+      "titleEn": "Numbers",
+      "descriptionHi": "1 से 100 तक आसान गिनती और उम्र बताना सीखें",
+      "iconKey": "numbers",
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "num_1",
+          "type": "mcq",
+          "promptHi": "“पाँच” को इंग्लिश में क्या कहते हैं?",
+          "speechText": "Five",
+          "options": ["Three", "Five", "Seven", "Nine"],
+          "answer": "Five",
+          "hintHi": "एक हाथ की उँगलियाँ!"
+        },
+        {
+          "id": "num_2",
+          "type": "match",
+          "promptHi": "गिनती की सही जोड़ी मिलाएँ",
+          "pairs": [
+            { "hi": "दो", "en": "Two" },
+            { "hi": "चार", "en": "Four" },
+            { "hi": "आठ", "en": "Eight" },
+            { "hi": "दस", "en": "Ten" }
+          ]
+        },
+        {
+          "id": "num_3",
+          "type": "fill",
+          "promptHi": "सही गिनती भरें:",
+          "sentenceTemplate": "One, two, three, ____, five.",
+          "speechText": "One two three four five",
+          "options": ["four", "six", "seven", "ten"],
+          "answer": "four",
+          "hintHi": "तीन के बाद चार आता है।"
+        },
+        {
+          "id": "num_4",
+          "type": "translate",
+          "promptHi": "इंग्लिश में लिखें: “बीस” (20)",
+          "speechText": "Twenty",
+          "answer": "Twenty",
+          "acceptedAnswers": ["twenty", "20"],
+          "hintHi": "T-w-e-n-t-y"
+        },
+        {
+          "id": "num_5",
+          "type": "listen",
+          "promptHi": "संख्या सुनें और शब्दों में लिखें",
+          "speechText": "Fifteen",
+          "answer": "Fifteen",
+          "acceptedAnswers": ["fifteen", "15"],
+          "hintHi": "10 और 5 मिलकर!"
+        },
+        {
+          "id": "num_6",
+          "type": "mcq",
+          "promptHi": "“एक सौ” (100) को इंग्लिश में क्या कहते हैं?",
+          "speechText": "One hundred",
+          "options": ["One hundred", "Fifty", "Ten", "Twenty"],
+          "answer": "One hundred",
+          "hintHi": "100 = hundred"
+        },
+        {
+          "id": "num_7",
+          "type": "speak",
+          "promptHi": "गिनकर बोलें",
+          "speechText": "I have two hands",
+          "answer": "I have two hands",
+          "acceptedAnswers": ["i have two hands", "i have 2 hands"],
+          "hintHi": "आई हैव टू हैंड्स"
+        },
+        {
+          "id": "num_8",
+          "type": "fill",
+          "promptHi": "सही संख्या चुनें: एक हफ्ते में कितने दिन?",
+          "sentenceTemplate": "A week has ____ days.",
+          "speechText": "A week has seven days",
+          "options": ["seven", "five", "three", "nine"],
+          "answer": "seven",
+          "hintHi": "रविवार से शनिवार = 7 दिन"
+        },
+        {
+          "id": "num_9",
+          "type": "listen",
+          "promptHi": "सुनें और इंग्लिश में लिखें",
+          "speechText": "Twelve",
+          "answer": "Twelve",
+          "acceptedAnswers": ["twelve", "12"],
+          "hintHi": "एक दर्जन = 12"
+        },
+        {
+          "id": "num_10",
+          "type": "speak",
+          "promptHi": "बोलकर दोहराएँ",
+          "speechText": "Count from one to ten",
+          "answer": "Count from one to ten",
+          "acceptedAnswers": ["count from one to ten", "count from 1 to 10"],
+          "hintHi": "काउंट फ़्रॉम वन टू टेन"
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "order": 6,
+      "titleHi": "रंग",
+      "titleEn": "Colors",
+      "descriptionHi": "इंद्रधनुष और आसपास की चीज़ों के रंग पहचानें",
+      "iconKey": "palette",
+      "xpReward": 50,
+      "questions": [
+        {
+          "id": "col_1",
+          "type": "mcq",
+          "promptHi": "“आसमान नीला है” — नीले को क्या कहते हैं?",
+          "speechText": "Blue",
+          "options": ["Blue", "Red", "Yellow", "Black"],
+          "answer": "Blue",
+          "hintHi": "Blue = नीला"
+        },
+        {
+          "id": "col_2",
+          "type": "match",
+          "promptHi": "रंगों की सही जोड़ी मिलाएँ",
+          "pairs": [
+            { "hi": "लाल", "en": "Red" },
+            { "hi": "हरा", "en": "Green" },
+            { "hi": "पीला", "en": "Yellow" },
+            { "hi": "सफ़ेद", "en": "White" }
+          ]
+        },
+        {
+          "id": "col_3",
+          "type": "fill",
+          "promptHi": "सही रंग भरें:",
+          "sentenceTemplate": "Grass is ____.",
+          "speechText": "Grass is green",
+          "options": ["green", "pink", "purple", "blue"],
+          "answer": "green",
+          "hintHi": "घास हरे रंग की होती है।"
+        },
+        {
+          "id": "col_4",
+          "type": "translate",
+          "promptHi": "इंग्लिश में लिखें: “मेरा पसंदीदा रंग नारंगी है”",
+          "speechText": "My favorite color is orange",
+          "answer": "My favorite color is orange",
+          "acceptedAnswers": ["my favorite color is orange", "my favourite colour is orange", "my favorite colour is orange"],
+          "hintHi": "संतरे के रंग को orange कहते हैं।"
+        },
+        {
+          "id": "col_5",
+          "type": "listen",
+          "promptHi": "सुनें और रंग का नाम लिखें",
+          "speechText": "Yellow",
+          "answer": "Yellow",
+          "acceptedAnswers": ["yellow"],
+          "hintHi": "सूरजमुखी का रंग!"
+        },
+        {
+          "id": "col_6",
+          "type": "mcq",
+          "promptHi": "“गुलाबी” को इंग्लिश में क्या कहते हैं?",
+          "speechText": "Pink",
+          "options": ["Pink", "Brown", "Grey", "Black"],
+          "answer": "Pink",
+          "hintHi": "P से शुरू होता है।"
+        },
+        {
+          "id": "col_7",
+          "type": "speak",
+          "promptHi": "बोलकर दोहराएँ",
+          "speechText": "The rose is red",
+          "answer": "The rose is red",
+          "acceptedAnswers": ["the rose is red", "rose is red"],
+          "hintHi": "द रोज़ इज़ रेड"
+        },
+        {
+          "id": "col_8",
+          "type": "fill",
+          "promptHi": "खाली जगह भरें:",
+          "sentenceTemplate": "Milk is ____ in color.",
+          "speechText": "Milk is white in color",
+          "options": ["white", "black", "red", "green"],
+          "answer": "white",
+          "hintHi": "दूध सफ़ेद होता है।"
+        },
+        {
+          "id": "col_9",
+          "type": "listen",
+          "promptHi": "सुनें और लिखें",
+          "speechText": "A rainbow has many colors",
+          "answer": "A rainbow has many colors",
+          "acceptedAnswers": ["a rainbow has many colors", "a rainbow has many colours"],
+          "hintHi": "इंद्रधनुष में कई रंग होते हैं।"
+        },
+        {
+          "id": "col_10",
+          "type": "speak",
+          "promptHi": "बोलकर अभ्यास करें",
+          "speechText": "The sky is blue",
+          "answer": "The sky is blue",
+          "acceptedAnswers": ["the sky is blue", "sky is blue"],
+          "hintHi": "द स्काई इज़ ब्लू"
+        }
+      ]
+    },
+    {
+      "id": "daily_routine",
+      "order": 7,
+      "titleHi": "रोज़मर्रा के काम",
+      "titleEn": "Daily Routine",
+      "descriptionHi": "सुबह उठने से रात को सोने तक की इंग्लिश सीखें",
+      "iconKey": "sun",
+      "xpReward": 60,
+      "questions": [
+        {
+          "id": "day_1",
+          "type": "mcq",
+          "promptHi": "“मैं सुबह जल्दी उठता हूँ” का सही इंग्लिश:",
+          "speechText": "I wake up early",
+          "options": ["I wake up early", "I sleep now", "I close the door", "I wash clothes"],
+          "answer": "I wake up early",
+          "hintHi": "Wake up = जागना"
+        },
+        {
+          "id": "day_2",
+          "type": "match",
+          "promptHi": "सही जोड़ी मिलाएँ",
+          "pairs": [
+            { "hi": "ब्रश करना", "en": "Brush teeth" },
+            { "hi": "नहाना", "en": "Take a bath" },
+            { "hi": "पढ़ाई करना", "en": "Study" },
+            { "hi": "सोना", "en": "Sleep" }
+          ]
+        },
+        {
+          "id": "day_3",
+          "type": "fill",
+          "promptHi": "वाक्य पूरा करें:",
+          "sentenceTemplate": "I ____ to school at eight.",
+          "speechText": "I go to school at eight",
+          "options": ["go", "eat", "drink", "buy"],
+          "answer": "go",
+          "hintHi": "स्कूल जाने के लिए go आता है।"
+        },
+        {
+          "id": "day_4",
+          "type": "translate",
+          "promptHi": "इंग्लिश में लिखें: “मैं अपना होमवर्क करता हूँ”",
+          "speechText": "I do my homework",
+          "answer": "I do my homework",
+          "acceptedAnswers": ["i do my homework"],
+          "hintHi": "I do my ____"
+        },
+        {
+          "id": "day_5",
+          "type": "listen",
+          "promptHi": "सुनें और वाक्य लिखें",
+          "speechText": "I brush my teeth",
+          "answer": "I brush my teeth",
+          "acceptedAnswers": ["i brush my teeth"],
+          "hintHi": "मैं अपने दाँत साफ़ करता हूँ।"
+        },
+        {
+          "id": "day_6",
+          "type": "mcq",
+          "promptHi": "“शाम को खेलना” को इंग्लिश में कहेंगे:",
+          "speechText": "Play in the evening",
+          "options": ["Play in the evening", "Sleep in the morning", "Read at night", "Run in class"],
+          "answer": "Play in the evening",
+          "hintHi": "Evening = शाम"
+        },
+        {
+          "id": "day_7",
+          "type": "speak",
+          "promptHi": "बोलकर दोहराएँ",
+          "speechText": "I go to bed early",
+          "answer": "I go to bed early",
+          "acceptedAnswers": ["i go to bed early"],
+          "hintHi": "आई गो टू बेड अर्ली"
+        },
+        {
+          "id": "day_8",
+          "type": "fill",
+          "promptHi": "सही शब्द चुनें:",
+          "sentenceTemplate": "I ____ my breakfast at home.",
+          "speechText": "I eat my breakfast at home",
+          "options": ["eat", "read", "draw", "fly"],
+          "answer": "eat",
+          "hintHi": "सुबह के नाश्ते को खाते (eat) हैं।"
+        },
+        {
+          "id": "day_9",
+          "type": "listen",
+          "promptHi": "सुनें और टाइप करें",
+          "speechText": "Wash your face",
+          "answer": "Wash your face",
+          "acceptedAnswers": ["wash your face"],
+          "hintHi": "अपना चेहरा धोएँ।"
+        },
+        {
+          "id": "day_10",
+          "type": "speak",
+          "promptHi": "बोलकर सुनाएँ",
+          "speechText": "I study every day",
+          "answer": "I study every day",
+          "acceptedAnswers": ["i study every day", "i study everyday"],
+          "hintHi": "आई स्टडी एवरी डे"
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "order": 8,
+      "titleHi": "बाज़ार",
+      "titleEn": "Market",
+      "descriptionHi": "दुकान में सामान खरीदना और दाम पूछना सीखें",
+      "iconKey": "bag",
+      "xpReward": 60,
+      "questions": [
+        {
+          "id": "mkt_1",
+          "type": "mcq",
+          "promptHi": "दुकान पर दाम पूछने के लिए क्या कहेंगे?",
+          "speechText": "How much is this",
+          "options": ["How much is this?", "What time is it?", "Where is school?", "Who are you?"],
+          "answer": "How much is this?",
+          "hintHi": "How much = कितना"
+        },
+        {
+          "id": "mkt_2",
+          "type": "match",
+          "promptHi": "बाज़ार के शब्दों की जोड़ी मिलाएँ",
+          "pairs": [
+            { "hi": "खरीदना", "en": "Buy" },
+            { "hi": "बेचना", "en": "Sell" },
+            { "hi": "पैसे", "en": "Money" },
+            { "hi": "दुकान", "en": "Shop" }
+          ]
+        },
+        {
+          "id": "mkt_3",
+          "type": "fill",
+          "promptHi": "खाली जगह भरें:",
+          "sentenceTemplate": "I want to ____ apples.",
+          "speechText": "I want to buy apples",
+          "options": ["buy", "sleep", "write", "sing"],
+          "answer": "buy",
+          "hintHi": "खरीदने को buy कहते हैं।"
+        },
+        {
+          "id": "mkt_4",
+          "type": "translate",
+          "promptHi": "इंग्लिश में लिखें: “एक किलो आलू”",
+          "speechText": "One kilo potatoes",
+          "answer": "One kilo potatoes",
+          "acceptedAnswers": ["one kilo potatoes", "one kilo potato", "1 kilo potatoes", "one kg potatoes"],
+          "hintHi": "आलू = potatoes"
+        },
+        {
+          "id": "mkt_5",
+          "type": "listen",
+          "promptHi": "सुनें और लिखें",
+          "speechText": "Give me a bag please",
+          "answer": "Give me a bag please",
+          "acceptedAnswers": ["give me a bag please"],
+          "hintHi": "कृपया मुझे एक थैला दीजिए।"
+        },
+        {
+          "id": "mkt_6",
+          "type": "mcq",
+          "promptHi": "“सस्ता” का उल्टा “महँगा” — इसे इंग्लिश में क्या कहते हैं?",
+          "speechText": "Expensive",
+          "options": ["Expensive", "Cheap", "Fresh", "Sweet"],
+          "answer": "Expensive",
+          "hintHi": "Cheap का उल्टा।"
+        },
+        {
+          "id": "mkt_7",
+          "type": "speak",
+          "promptHi": "बोलकर दोहराएँ",
+          "speechText": "These fruits are fresh",
+          "answer": "These fruits are fresh",
+          "acceptedAnswers": ["these fruits are fresh"],
+          "hintHi": "दीज़ फ़्रूट्स आर फ़्रेश"
+        },
+        {
+          "id": "mkt_8",
+          "type": "fill",
+          "promptHi": "सही शब्द चुनें:",
+          "sentenceTemplate": "Here is the ____.",
+          "speechText": "Here is the money",
+          "options": ["money", "rain", "tree", "moon"],
+          "answer": "money",
+          "hintHi": "पैसे देते समय बोलते हैं।"
+        },
+        {
+          "id": "mkt_9",
+          "type": "listen",
+          "promptHi": "सुनें और टाइप करें",
+          "speechText": "That is very cheap",
+          "answer": "That is very cheap",
+          "acceptedAnswers": ["that is very cheap"],
+          "hintHi": "वह बहुत सस्ता है।"
+        },
+        {
+          "id": "mkt_10",
+          "type": "speak",
+          "promptHi": "बोलकर अभ्यास करें",
+          "speechText": "Can I pay now",
+          "answer": "Can I pay now",
+          "acceptedAnswers": ["can i pay now"],
+          "hintHi": "कैन आई पे नाउ"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "order": 9,
+      "titleHi": "सवाल पूछना",
+      "titleEn": "Questions",
+      "descriptionHi": "क्या, कहाँ, कब, क्यों और कैसे पूछना सीखें",
+      "iconKey": "question",
+      "xpReward": 60,
+      "questions": [
+        {
+          "id": "que_1",
+          "type": "mcq",
+          "promptHi": "“कहाँ” को इंग्लिश में क्या कहते हैं?",
+          "speechText": "Where",
+          "options": ["Where", "When", "Why", "Who"],
+          "answer": "Where",
+          "hintHi": "जगह पूछने के लिए Where आता है।"
+        },
+        {
+          "id": "que_2",
+          "type": "match",
+          "promptHi": "सवाल वाले शब्दों की जोड़ी मिलाएँ",
+          "pairs": [
+            { "hi": "क्या", "en": "What" },
+            { "hi": "कौन", "en": "Who" },
+            { "hi": "कब", "en": "When" },
+            { "hi": "क्यों", "en": "Why" }
+          ]
+        },
+        {
+          "id": "que_3",
+          "type": "fill",
+          "promptHi": "सही शब्द चुनें:",
+          "sentenceTemplate": "____ is your best friend?",
+          "speechText": "Who is your best friend",
+          "options": ["Who", "What", "When", "Where"],
+          "answer": "Who",
+          "hintHi": "व्यक्ति का नाम पूछने के लिए Who।"
+        },
+        {
+          "id": "que_4",
+          "type": "translate",
+          "promptHi": "इंग्लिश में लिखें: “तुम कहाँ जा रहे हो?”",
+          "speechText": "Where are you going",
+          "answer": "Where are you going",
+          "acceptedAnswers": ["where are you going", "where are you going?"],
+          "hintHi": "Where + are you + going"
+        },
+        {
+          "id": "que_5",
+          "type": "listen",
+          "promptHi": "सुनें और सवाल लिखें",
+          "speechText": "What time is it",
+          "answer": "What time is it",
+          "acceptedAnswers": ["what time is it", "what time is it?"],
+          "hintHi": "समय पूछने का आसान तरीका!"
+        },
+        {
+          "id": "que_6",
+          "type": "mcq",
+          "promptHi": "“तुम खुश क्यों हो?” में ‘क्यों’ का इंग्लिश शब्द:",
+          "speechText": "Why are you happy",
+          "options": ["Why", "Who", "Which", "Where"],
+          "answer": "Why",
+          "hintHi": "कारण पूछने के लिए Why।"
+        },
+        {
+          "id": "que_7",
+          "type": "speak",
+          "promptHi": "बोलकर दोहराएँ",
+          "speechText": "Can you help me",
+          "answer": "Can you help me",
+          "acceptedAnswers": ["can you help me"],
+          "hintHi": "कैन यू हेल्प मी"
+        },
+        {
+          "id": "que_8",
+          "type": "fill",
+          "promptHi": "सही शब्द चुनें:",
+          "sentenceTemplate": "____ is the bus coming?",
+          "speechText": "When is the bus coming",
+          "options": ["When", "Who", "What", "How"],
+          "answer": "When",
+          "hintHi": "समय पूछने के लिए When।"
+        },
+        {
+          "id": "que_9",
+          "type": "listen",
+          "promptHi": "सुनें और टाइप करें",
+          "speechText": "How do you spell this",
+          "answer": "How do you spell this",
+          "acceptedAnswers": ["how do you spell this", "how do you spell this?"],
+          "hintHi": "स्पेलिंग पूछने का वाक्य।"
+        },
+        {
+          "id": "que_10",
+          "type": "speak",
+          "promptHi": "बोलकर सुनाएँ",
+          "speechText": "May I come in",
+          "answer": "May I come in",
+          "acceptedAnswers": ["may i come in"],
+          "hintHi": "मे आई कम इन"
+        }
+      ]
+    },
+    {
+      "id": "sentences",
+      "order": 10,
+      "titleHi": "छोटे वाक्य",
+      "titleEn": "Sentences",
+      "descriptionHi": "रोज़ बोलने वाले पूरे और असरदार वाक्य सीखें",
+      "iconKey": "chat",
+      "xpReward": 75,
+      "questions": [
+        {
+          "id": "sen_1",
+          "type": "mcq",
+          "promptHi": "“मैं यह कर सकता हूँ” कैसे कहेंगे?",
+          "speechText": "I can do it",
+          "options": ["I can do it", "I cannot sleep", "You go home", "Open the book"],
+          "answer": "I can do it",
+          "hintHi": "Can = सकता हूँ"
+        },
+        {
+          "id": "sen_2",
+          "type": "match",
+          "promptHi": "पूरे वाक्यों की सही जोड़ी मिलाएँ",
+          "pairs": [
+            { "hi": "अंदर आओ", "en": "Come in" },
+            { "hi": "बैठ जाओ", "en": "Sit down" },
+            { "hi": "खड़े हो जाओ", "en": "Stand up" },
+            { "hi": "ध्यान दो", "en": "Pay attention" }
+          ]
+        },
+        {
+          "id": "sen_3",
+          "type": "fill",
+          "promptHi": "वाक्य पूरा करें:",
+          "sentenceTemplate": "Please ____ the door.",
+          "speechText": "Please open the door",
+          "options": ["open", "eat", "sing", "laugh"],
+          "answer": "open",
+          "hintHi": "दरवाज़ा खोलने को open कहते हैं।"
+        },
+        {
+          "id": "sen_4",
+          "type": "translate",
+          "promptHi": "इंग्लिश में लिखें: “मुझे समझ आ गया”",
+          "speechText": "I understand",
+          "answer": "I understand",
+          "acceptedAnswers": ["i understand", "i understood"],
+          "hintHi": "समझना = understand"
+        },
+        {
+          "id": "sen_5",
+          "type": "listen",
+          "promptHi": "सुनें और वाक्य लिखें",
+          "speechText": "Speak slowly please",
+          "answer": "Speak slowly please",
+          "acceptedAnswers": ["speak slowly please"],
+          "hintHi": "कृपया धीरे बोलिए।"
+        },
+        {
+          "id": "sen_6",
+          "type": "mcq",
+          "promptHi": "“बारिश हो रही है” को इंग्लिश में कहेंगे:",
+          "speechText": "It is raining",
+          "options": ["It is raining", "It is sunny", "It is hot", "It is dark"],
+          "answer": "It is raining",
+          "hintHi": "Rain = बारिश"
+        },
+        {
+          "id": "sen_7",
+          "type": "speak",
+          "promptHi": "जोश के साथ बोलें",
+          "speechText": "I am ready to learn",
+          "answer": "I am ready to learn",
+          "acceptedAnswers": ["i am ready to learn", "i'm ready to learn"],
+          "hintHi": "आई एम रेडी टू लर्न"
+        },
+        {
+          "id": "sen_8",
+          "type": "fill",
+          "promptHi": "सही शब्द भरें:",
+          "sentenceTemplate": "Never ____ up trying.",
+          "speechText": "Never give up trying",
+          "options": ["give", "take", "run", "jump"],
+          "answer": "give",
+          "hintHi": "Give up = हार मानना"
+        },
+        {
+          "id": "sen_9",
+          "type": "listen",
+          "promptHi": "सुनें और पूरा वाक्य लिखें",
+          "speechText": "Have a great day",
+          "answer": "Have a great day",
+          "acceptedAnswers": ["have a great day"],
+          "hintHi": "आपका दिन बहुत अच्छा हो!"
+        },
+        {
+          "id": "sen_10",
+          "type": "speak",
+          "promptHi": "आख़िरी सवाल — गर्व से बोलें!",
+          "speechText": "I can speak English",
+          "answer": "I can speak English",
+          "acceptedAnswers": ["i can speak english"],
+          "hintHi": "आई कैन स्पीक इंग्लिश!"
+        }
+      ]
+    }
+  ]
+}

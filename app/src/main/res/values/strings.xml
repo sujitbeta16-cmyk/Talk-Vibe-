@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">TalkVibe</string>
+    <string name="splash_tagline">खेल-खेल में इंग्लिश बोलना सीखो!</string>
+    <string name="splash_loading">तैयारी हो रही है…</string>
+
+    <string name="login_title">TalkVibe में स्वागत है!</string>
+    <string name="login_subtitle">रोज़ 5 मिनट मज़े से हिंदी से इंग्लिश सीखें!</string>
+    <string name="login_google_button">Google से साइन इन करें</string>
+    <string name="login_guest_button">मेहमान के रूप में सीखें (ऑफ़लाइन)</string>
+    <string name="login_guest_hint">इंटरनेट नहीं है? कोई बात नहीं! आपका पूरा प्रोग्रेस फ़ोन में सेव रहेगा।</string>
+    <string name="login_privacy_link">गोपनीयता नीति पढ़ें</string>
+    <string name="login_error_generic">साइन इन नहीं हो सका। कृपया दोबारा कोशिश करें या मेहमान मोड चुनें।</string>
+    <string name="login_cancelled">साइन इन रद्द कर दिया गया।</string>
+
+    <string name="nav_home">सीखो</string>
+    <string name="nav_mistakes">गलतियाँ</string>
+    <string name="nav_profile">प्रोफ़ाइल</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <string name="home_greeting">नमस्ते, %1$s!</string>
+    <string name="home_subtitle">आज का अगला पाठ चुनें</string>
+    <string name="home_xp_label">%1$d XP</string>
+    <string name="home_streak_label">%1$d दिन</string>
+    <string name="home_daily_goal">आज का लक्ष्य: %1$d / %2$d XP</string>
+    <string name="home_path_title">आपकी सीखने की यात्रा</string>
+    <string name="home_lesson_locked_hint">पिछले पाठ में 70% अंक पाकर इसे खोलें</string>
+    <string name="home_lesson_best_score">सर्वश्रेष्ठ: %1$d%%</string>
+    <string name="home_lesson_start">शुरू करें</string>
+    <string name="home_lesson_replay">फिर खेलें</string>
+    <string name="home_sync_synced">क्लाउड से जुड़ा</string>
+    <string name="home_sync_offline">ऑफ़लाइन सेव</string>
+    <string name="home_sync_syncing">सिंक हो रहा…</string>
+
+    <string name="lesson_question_progress">सवाल %1$d / %2$d</string>
+    <string name="lesson_check_button">जाँचें</string>
+    <string name="lesson_next_button">आगे बढ़ें</string>
+    <string name="lesson_finish_button">परिणाम देखें</string>
+    <string name="lesson_skip_speak">अभी छोड़ें (स्किप करें)</string>
+    <string name="lesson_listen_button">सुनें</string>
+    <string name="lesson_listen_slow">धीरे सुनें</string>
+    <string name="lesson_speak_button">बोलने के लिए टैप करें</string>
+    <string name="lesson_speak_listening">सुन रहे हैं… अब बोलिए!</string>
+    <string name="lesson_speak_permission_hint">बोलने वाले सवालों के लिए माइक की अनुमति ज़रूरी है। आप चाहें तो छोड़ भी सकते हैं।</string>
+    <string name="lesson_speak_permission_btn">माइक चालू करें</string>
+    <string name="lesson_speak_unavailable">इस फ़ोन में वॉइस पहचान उपलब्ध नहीं है। इसे छोड़ें या नीचे लिखें।</string>
+    <string name="lesson_speak_heard">आपने बोला: “%1$s”</string>
+    <string name="lesson_input_hint">यहाँ इंग्लिश में लिखें…</string>
+    <string name="lesson_match_hint">पहले हिंदी शब्द चुनें, फिर सही इंग्लिश शब्द चुनें</string>
+    <string name="lesson_feedback_correct">शाबाश! बिल्कुल सही!</string>
+    <string name="lesson_feedback_wrong">अरे कोई बात नहीं! सही उत्तर:</string>
+    <string name="lesson_feedback_skipped">कोई बात नहीं, अगली बार बोलने की कोशिश करें!</string>
+    <string name="lesson_exit_title">पाठ बीच में छोड़ें?</string>
+    <string name="lesson_exit_body">अभी बाहर जाने पर इस पाठ की वर्तमान प्रगति सेव नहीं होगी।</string>
+    <string name="lesson_exit_confirm">बाहर जाएँ</string>
+    <string name="lesson_exit_stay">सीखते रहें</string>
+
+    <string name="type_mcq">सही उत्तर चुनें</string>
+    <string name="type_match">जोड़ी मिलाएँ</string>
+    <string name="type_translate">अनुवाद करें</string>
+    <string name="type_fill">खाली जगह भरें</string>
+    <string name="type_listen">सुनें और लिखें</string>
+    <string name="type_speak">बोलकर दोहराएँ</string>
+
+    <string name="result_passed_title">वाह! कमाल कर दिया!</string>
+    <string name="result_retry_title">बहुत अच्छा प्रयास!</string>
+    <string name="result_passed_sub">आपने अगला पाठ अनलॉक कर दिया है!</string>
+    <string name="result_retry_sub">अगला पाठ खोलने के लिए कम से कम 70% अंक चाहिए। एक बार फिर कोशिश करें!</string>
+    <string name="result_score_label">सही जवाब</string>
+    <string name="result_xp_earned">मिले XP</string>
+    <string name="result_accuracy_label">सटीकता</string>
+    <string name="result_home_button">पाठ सूची पर जाएँ</string>
+    <string name="result_retry_button">दोबारा खेलें</string>
+    <string name="result_next_lesson_button">अगला पाठ खोलें</string>
+    <string name="result_review_mistakes_button">गलतियाँ दोहराएँ (%1$d)</string>
+
+    <string name="mistakes_title">गलतियों का अभ्यास</string>
+    <string name="mistakes_subtitle">जिन सवालों में गलती हुई थी, उन्हें यहाँ फिर से सही करें</string>
+    <string name="mistakes_empty_title">कोई गलती बाकी नहीं!</string>
+    <string name="mistakes_empty_sub">शानदार! जब भी किसी पाठ में कोई सवाल गलत होगा, वह यहाँ अभ्यास के लिए आ जाएगा।</string>
+    <string name="mistakes_practice_button">अभ्यास शुरू करें (%1$d)</string>
+    <string name="mistakes_clear_item">हटाएँ</string>
+    <string name="mistakes_missed_count">%1$d बार गलत हुआ</string>
+
+    <string name="profile_title">मेरी प्रोफ़ाइल</string>
+    <string name="profile_edit_name">नाम बदलें</string>
+    <string name="profile_name_label">आपका नाम</string>
+    <string name="profile_save_button">सेव करें</string>
+    <string name="profile_avatar_title">अपना अवतार चुनें</string>
+    <string name="profile_guest_badge">मेहमान मोड (ऑफ़लाइन)</string>
+    <string name="profile_cloud_badge">Google खाता जुड़ा हुआ</string>
+    <string name="profile_completed_lessons">पूरे पाठ</string>
+    <string name="profile_total_xp">कुल XP</string>
+    <string name="profile_streak">लगातार दिन</string>
+    <string name="profile_sync_now">अभी क्लाउड से सिंक करें</string>
+    <string name="profile_logout_button">लॉग आउट करें</string>
+    <string name="profile_delete_account_button">खाता हटाएँ</string>
+    <string name="profile_delete_confirm_title">खाता और प्रोग्रेस हटाएँ?</string>
+    <string name="profile_delete_confirm_body">इससे आपका नाम, XP, स्ट्रीक और सभी पाठों की प्रगति हमेशा के लिए हट जाएगी।</string>
+    <string name="profile_delete_reauth_body">सुरक्षा के लिए, खाता हटाने से पहले आपको अपने Google खाते से दोबारा साइन इन करना होगा। पुष्टि होते ही आपका नाम, XP, स्ट्रीक और क्लाउड/लोकल प्रोग्रेस हमेशा के लिए हट जाएगा।</string>
+    <string name="profile_delete_reauth_button">Google से पुष्टि करें और हटाएँ</string>
+    <string name="profile_delete_cancelled">खाता हटाना रद्द कर दिया गया।</string>
+    <string name="profile_delete_failed">खाता हटाया नहीं जा सका। कृपया दोबारा साइन इन करके कोशिश करें।</string>
+    <string name="profile_delete_in_progress">खाते की पुष्टि हो रही है…</string>
+    <string name="profile_cancel">रद्द करें</string>
+    <string name="profile_confirm_delete">हाँ, हटाएँ</string>
+    <string name="profile_link_google">प्रोग्रेस सेव रखने के लिए Google से जुड़ें</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_sound_title">बोलकर सुनाना और ध्वनि</string>
+    <string name="settings_sound_sub">सवाल खुलने पर इंग्लिश वाक्य अपने-आप सुनाएँ</string>
+    <string name="settings_speech_speed">बोलने की गति</string>
+    <string name="settings_speed_slow">धीरे</string>
+    <string name="settings_speed_normal">सामान्य</string>
+    <string name="settings_speed_fast">तेज़</string>
+    <string name="settings_daily_goal">रोज़ का लक्ष्य (XP)</string>
+    <string name="settings_dark_mode">डार्क मोड</string>
+    <string name="settings_dark_mode_sub">रात में आँखों को आराम देने वाली थीम</string>
+    <string name="settings_privacy_title">गोपनीयता नीति</string>
+    <string name="settings_privacy_sub">हम आपका डेटा कैसे सुरक्षित रखते हैं</string>
+    <string name="settings_reset_progress">लोकल प्रोग्रेस रीसेट करें</string>
+    <string name="settings_reset_confirm_title">सब प्रोग्रेस रीसेट करें?</string>
+    <string name="settings_reset_confirm_body">यह आपके इस फ़ोन के XP, स्ट्रीक और पाठ स्कोर को 0 कर देगा।</string>
+    <string name="settings_app_info">TalkVibe संस्करण 1.0 • बिना AI</string>
+
+    <string name="privacy_title">गोपनीयता नीति</string>
+    <string name="privacy_back_desc">वापस जाएँ</string>
+</resources>

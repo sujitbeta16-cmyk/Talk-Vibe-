@@ -1,0 +1,176 @@
+{
+  "entities": {
+    "UserProgress": {
+      "title": "UserProgress",
+      "description": "Learner profile, XP, daily streak, and app settings for TalkVibe",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID owning this profile"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Learner display name shown on profile (1-60 chars)"
+        },
+        "avatarId": {
+          "type": "string",
+          "description": "Selected child-friendly avatar identifier"
+        },
+        "totalXp": {
+          "type": "integer",
+          "description": "Total accumulated XP across lessons"
+        },
+        "streakDays": {
+          "type": "integer",
+          "description": "Current consecutive daily practice streak"
+        },
+        "lastPracticeDay": {
+          "type": "string",
+          "description": "Last practice date in YYYY-MM-DD format or empty string"
+        },
+        "soundEnabled": {
+          "type": "boolean",
+          "description": "Whether feedback sounds and automatic pronunciation are enabled"
+        },
+        "speechRate": {
+          "type": "number",
+          "description": "Text-to-speech playback rate between 0.5 and 1.5"
+        },
+        "dailyGoalXp": {
+          "type": "integer",
+          "description": "Daily XP goal between 10 and 200"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created (submit FieldValue.serverTimestamp())"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when last updated (submit FieldValue.serverTimestamp())"
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "avatarId",
+        "totalXp",
+        "streakDays",
+        "lastPracticeDay",
+        "soundEnabled",
+        "speechRate",
+        "dailyGoalXp",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "LessonProgress": {
+      "title": "LessonProgress",
+      "description": "Best score, stars, and unlock status for a single lesson",
+      "type": "object",
+      "properties": {
+        "lessonId": {
+          "type": "string",
+          "description": "Identifier matching the lesson in lessons.json"
+        },
+        "bestScorePercent": {
+          "type": "integer",
+          "description": "Highest percentage score achieved (0-100)"
+        },
+        "stars": {
+          "type": "integer",
+          "description": "Stars earned for this lesson (0-3)"
+        },
+        "passed": {
+          "type": "boolean",
+          "description": "True when bestScorePercent >= 70"
+        },
+        "attempts": {
+          "type": "integer",
+          "description": "Number of completed attempts"
+        },
+        "completedOnce": {
+          "type": "boolean",
+          "description": "Whether the learner has finished the lesson at least once"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created (submit FieldValue.serverTimestamp())"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when last updated (submit FieldValue.serverTimestamp())"
+        }
+      },
+      "required": [
+        "lessonId",
+        "bestScorePercent",
+        "stars",
+        "passed",
+        "attempts",
+        "completedOnce",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "MistakeRecord": {
+      "title": "MistakeRecord",
+      "description": "Tracked wrong answer for the mistake revision screen",
+      "type": "object",
+      "properties": {
+        "questionId": {
+          "type": "string",
+          "description": "Identifier matching the question in lessons.json"
+        },
+        "lessonId": {
+          "type": "string",
+          "description": "Lesson identifier owning this question"
+        },
+        "missCount": {
+          "type": "integer",
+          "description": "How many times the learner missed this question"
+        },
+        "lastUserAnswer": {
+          "type": "string",
+          "description": "Most recent incorrect answer entered by the learner"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created (submit FieldValue.serverTimestamp())"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when last updated (submit FieldValue.serverTimestamp())"
+        }
+      },
+      "required": [
+        "questionId",
+        "lessonId",
+        "missCount",
+        "lastUserAnswer",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProgress" },
+      "description": "Authenticated user's TalkVibe profile, XP, streak, and preferences"
+    },
+    "/users/{userId}/lessonProgress/{lessonId}": {
+      "schema": { "$ref": "#/entities/LessonProgress" },
+      "description": "Per-lesson scores, stars, attempts, and pass status"
+    },
+    "/users/{userId}/mistakes/{questionId}": {
+      "schema": { "$ref": "#/entities/MistakeRecord" },
+      "description": "Questions waiting for mistake revision"
+    }
+  }
+}
