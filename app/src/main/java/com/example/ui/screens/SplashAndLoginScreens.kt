@@ -141,6 +141,7 @@ fun LoginScreen(
     onGoogleSignIn: () -> Unit,
     onContinueAsGuest: () -> Unit,
     onOpenPrivacyPolicy: () -> Unit,
+    showGoogleSignIn: Boolean = true,
 ) {
     Box(
         modifier = Modifier
@@ -214,41 +215,43 @@ fun LoginScreen(
                 Spacer(Modifier.height(14.dp))
             }
 
-            Button(
-                onClick = onGoogleSignIn,
-                enabled = !isSigningIn,
-                shape = RoundedCornerShape(20.dp),
-                colors = ButtonDefaults.buttonColors(
-                    containerColor = MaterialTheme.colorScheme.primary,
-                    contentColor = MaterialTheme.colorScheme.onPrimary,
-                ),
-                elevation = ButtonDefaults.buttonElevation(defaultElevation = 3.dp),
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(56.dp)
-                    .testTag("google_sign_in_button"),
-            ) {
-                if (isSigningIn) {
-                    CircularProgressIndicator(
-                        color = MaterialTheme.colorScheme.onPrimary,
-                        strokeWidth = 2.5.dp,
-                        modifier = Modifier.size(22.dp),
-                    )
-                } else {
-                    Icon(
-                        imageVector = Icons.Rounded.AccountCircle,
-                        contentDescription = null,
-                        modifier = Modifier.size(22.dp),
-                    )
-                    Spacer(Modifier.width(10.dp))
-                    Text(
-                        text = stringResource(R.string.login_google_button),
-                        style = MaterialTheme.typography.labelLarge,
-                    )
+            if (showGoogleSignIn) {
+                Button(
+                    onClick = onGoogleSignIn,
+                    enabled = !isSigningIn,
+                    shape = RoundedCornerShape(20.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = MaterialTheme.colorScheme.primary,
+                        contentColor = MaterialTheme.colorScheme.onPrimary,
+                    ),
+                    elevation = ButtonDefaults.buttonElevation(defaultElevation = 3.dp),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(56.dp)
+                        .testTag("google_sign_in_button"),
+                ) {
+                    if (isSigningIn) {
+                        CircularProgressIndicator(
+                            color = MaterialTheme.colorScheme.onPrimary,
+                            strokeWidth = 2.5.dp,
+                            modifier = Modifier.size(22.dp),
+                        )
+                    } else {
+                        Icon(
+                            imageVector = Icons.Rounded.AccountCircle,
+                            contentDescription = null,
+                            modifier = Modifier.size(22.dp),
+                        )
+                        Spacer(Modifier.width(10.dp))
+                        Text(
+                            text = stringResource(R.string.login_google_button),
+                            style = MaterialTheme.typography.labelLarge,
+                        )
+                    }
                 }
-            }
 
-            Spacer(Modifier.height(14.dp))
+                Spacer(Modifier.height(14.dp))
+            }
 
             OutlinedButton(
                 onClick = onContinueAsGuest,

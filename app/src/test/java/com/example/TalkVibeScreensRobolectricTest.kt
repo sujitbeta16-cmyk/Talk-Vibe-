@@ -78,7 +78,7 @@ class TalkVibeScreensRobolectricTest {
         assertTrue(AnswerMatcher.isCorrectSpeech(speakQ, listOf("good morning friend")))
         assertFalse(AnswerMatcher.isCorrectSpeech(speakQ, listOf("goodbye")))
 
-        val today = "2026-12-28"
+        val today = TalkVibeRepository.todayIso()
         assertEquals(1, TalkVibeRepository.computeUpdatedStreak("", 0, today))
         assertEquals(3, TalkVibeRepository.computeUpdatedStreak(today, 3, today))
         assertEquals(4, TalkVibeRepository.computeUpdatedStreak(TalkVibeRepository.yesterdayIso(), 3, today))
@@ -117,6 +117,27 @@ class TalkVibeScreensRobolectricTest {
         composeRule.onNodeWithTag("login_privacy_button").performScrollTo().performClick()
         assertTrue(guestClicked)
         assertTrue(privacyClicked)
+    }
+
+    @Test
+    fun `login screen hides google button when firebase is missing`() {
+        var guestClicked = false
+        composeRule.setContent {
+            TalkVibeTheme {
+                LoginScreen(
+                    isSigningIn = false,
+                    errorMessage = null,
+                    showGoogleSignIn = false,
+                    onGoogleSignIn = {},
+                    onContinueAsGuest = { guestClicked = true },
+                    onOpenPrivacyPolicy = {},
+                )
+            }
+        }
+        composeRule.waitForIdle()
+        composeRule.onNodeWithTag("google_sign_in_button").assertDoesNotExist()
+        composeRule.onNodeWithTag("guest_mode_button").performScrollTo().performClick()
+        assertTrue(guestClicked)
     }
 
     @Test

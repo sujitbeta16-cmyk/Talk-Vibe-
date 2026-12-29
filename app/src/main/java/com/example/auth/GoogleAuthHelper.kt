@@ -9,7 +9,6 @@ import androidx.credentials.CredentialManager
 import androidx.credentials.CustomCredential
 import androidx.credentials.GetCredentialRequest
 import androidx.credentials.exceptions.GetCredentialCancellationException
-import com.example.R
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
@@ -31,12 +30,22 @@ tailrec fun Context?.findActivity(): Activity? = when (this) {
     else -> null
 }
 
-fun isFirebaseConfigured(context: Context): Boolean = try {
-    context.getString(R.string.default_web_client_id).isNotBlank() &&
-        context.getString(R.string.firestore_database_id).isNotBlank()
+fun getDefaultWebClientId(context: Context): String? = try {
+    val resId = context.resources.getIdentifier("default_web_client_id", "string", context.packageName)
+    if (resId != 0) context.getString(resId).takeIf { it.isNotBlank() } else null
 } catch (_: Exception) {
-    false
+    null
 }
+
+fun getFirestoreDatabaseId(context: Context): String? = try {
+    val resId = context.resources.getIdentifier("firestore_database_id", "string", context.packageName)
+    if (resId != 0) context.getString(resId).takeIf { it.isNotBlank() } else null
+} catch (_: Exception) {
+    null
+}
+
+fun isFirebaseConfigured(context: Context): Boolean =
+    getDefaultWebClientId(context) != null && getFirestoreDatabaseId(context) != null
 
 fun attemptAutoSignIn(
     context: Context,
@@ -59,9 +68,7 @@ fun attemptAutoSignIn(
         onUnauthenticated()
         return
     }
-    val clientId = try {
-        context.getString(R.string.default_web_client_id)
-    } catch (_: Exception) {
+    val clientId = getDefaultWebClientId(context) ?: run {
         onUnauthenticated()
         return
     }
@@ -104,9 +111,7 @@ fun onGoogleSignInClicked(
         onAuthError("स्क्रीन संदर्भ नहीं मिला। कृपया दोबारा प्रयास करें।")
         return
     }
-    val clientId = try {
-        context.getString(R.string.default_web_client_id)
-    } catch (_: Exception) {
+    val clientId = getDefaultWebClientId(context) ?: run {
         onAuthError("Google साइन इन कॉन्फ़िगरेशन नहीं मिला। आप मेहमान मोड में सीख सकते हैं।")
         return
     }
@@ -168,11 +173,8 @@ suspend fun reauthenticateWithGoogle(
 ): ReauthResult {
     val activity = context.findActivity()
         ?: return ReauthResult.Error("स्क्रीन संदर्भ नहीं मिला। कृपया दोबारा प्रयास करें।")
-    val clientId = try {
-        context.getString(R.string.default_web_client_id)
-    } catch (_: Exception) {
-        return ReauthResult.Error("Google साइन इन कॉन्फ़िगरेशन नहीं मिला।")
-    }
+    val clientId = getDefaultWebClientId(context)
+        ?: return ReauthResult.Error("Google साइन इन कॉन्फ़िगरेशन नहीं मिला।")
     val signInOption = GetSignInWithGoogleOption.Builder(serverClientId = clientId).build()
     val request = GetCredentialRequest.Builder()
         .addCredentialOption(signInOption)

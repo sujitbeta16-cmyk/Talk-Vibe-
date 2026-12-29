@@ -57,6 +57,7 @@ import com.example.audio.TtsManager
 import com.example.auth.ReauthResult
 import com.example.auth.attemptAutoSignIn
 import com.example.auth.deleteAuthAccountSafely
+import com.example.auth.getFirestoreDatabaseId
 import com.example.auth.isFirebaseConfigured
 import com.example.auth.onGoogleSignInClicked
 import com.example.auth.reauthenticateWithGoogle
@@ -189,6 +190,7 @@ fun TalkVibeAppRoot(
                     LoginScreen(
                         isSigningIn = isSigningIn,
                         errorMessage = loginError,
+                        showGoogleSignIn = firebaseAvailable,
                         onGoogleSignIn = {
                             if (credentialManager == null || authInstance == null) {
                                 loginError = "Google साइन इन उपलब्ध नहीं है। कृपया मेहमान मोड चुनें।"
@@ -247,8 +249,10 @@ fun TalkVibeAppRoot(
                     val lessons = LessonJsonLoader(app).loadLessons()
                     val remote = if (isCloudUser) {
                         try {
-                            val databaseId = app.getString(R.string.firestore_database_id)
-                            FirestoreSyncRepository(FirebaseFirestore.getInstance(databaseId))
+                            val databaseId = getFirestoreDatabaseId(app)
+                            if (databaseId != null) {
+                                FirestoreSyncRepository(FirebaseFirestore.getInstance(databaseId))
+                            } else null
                         } catch (_: Exception) {
                             null
                         }
@@ -423,6 +427,7 @@ fun TalkVibeAppRoot(
                                         }
                                     },
                                     isDeleting = isDeletingAccount,
+                                    showGoogleLink = firebaseAvailable,
                                     onDeleteAccountConfirmed = {
                                         val user = currentUser
                                         scope.launch {

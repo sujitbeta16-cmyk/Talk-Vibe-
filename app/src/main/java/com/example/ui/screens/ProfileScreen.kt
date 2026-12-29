@@ -72,6 +72,7 @@ fun ProfileScreen(
     onLogout: () -> Unit,
     onDeleteAccountConfirmed: () -> Unit,
     isDeleting: Boolean = false,
+    showGoogleLink: Boolean = true,
     modifier: Modifier = Modifier,
 ) {
     var showEditNameDialog by remember { mutableStateOf(false) }
@@ -255,7 +256,7 @@ fun ProfileScreen(
                     Spacer(Modifier.width(8.dp))
                     Text(stringResource(R.string.profile_sync_now))
                 }
-            } else {
+            } else if (showGoogleLink) {
                 Button(
                     onClick = onLinkGoogle,
                     shape = RoundedCornerShape(18.dp),
